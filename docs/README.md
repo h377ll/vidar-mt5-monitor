@@ -9,6 +9,7 @@ provenance.
 
 | Goal | Read |
 |---|---|
+| Document a protection change | [Worked example](operator-review.md), [Obsidian instructions in Spanish](../skills/obsidian-registro/SKILL.md) and [blank note](../skills/obsidian-registro/assets/ficha.md) |
 | Understand the system | [Overview and architecture](../README.md#system-architecture), then [demo observers](phase-c/OBSERVERS.md) |
 | Reproduce the experimental baseline | [Test commands](../README.md#requirements-and-reproducible-tests), [validation](VALIDATION.md) and [sanitized results](../evidence/publication/results.json) |
 | Review data and isolation risks | [Security](../SECURITY.md) and [development limitations](../README.md#development-status-and-limitations) |

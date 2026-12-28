@@ -11,6 +11,7 @@ docs/PRESENTATION.md
 docs/PROVENANCE.md
 docs/README.md
 docs/VALIDATION.md
+docs/operator-review.md
 docs/phase-c/OBSERVERS.md
 docs/phase-c/WINE-BOTTLES-RUNTIME-2026-11-25.md
 docs/provenance/source-files.json
@@ -25,6 +26,9 @@ evidence/publication/results.json
 evidence/publication/scanner.json
 evidence/publication/service-tests.txt
 evidence/publication/supervisor-tests.txt
+skills/obsidian-registro/SKILL.md
+skills/obsidian-registro/agents/openai.yaml
+skills/obsidian-registro/assets/ficha.md
 src/engine/__init__.py
 src/engine/alerts.py
 src/engine/contracts.py

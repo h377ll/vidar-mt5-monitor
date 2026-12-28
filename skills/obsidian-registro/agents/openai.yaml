@@ -1,0 +1,4 @@
+interface:
+  display_name: "Registro en Obsidian"
+  short_description: "Anota eventos confirmados sin duplicarlos"
+  default_prompt: "Usa $obsidian-registro para preparar en Markdown una ficha con los eventos confirmados que te doy."

@@ -158,6 +158,7 @@ Spanish so the original evidence and caveats remain traceable.
 
 | Reference | Purpose |
 |---|---|
+| [Obsidian journal](docs/operator-review.md) | One illustrative workflow and a [Spanish Obsidian skill](skills/obsidian-registro/SKILL.md) with a blank note |
 | [Validation](docs/VALIDATION.md) | Baseline environment, check counts and what the tests do not establish |
 | [Provenance](docs/PROVENANCE.md) | Selected public sources, transformations, exclusions and rights |
 | [Per-file provenance](docs/provenance/source-files.json) | Source and public hashes for the original selected code |
@@ -171,6 +172,7 @@ Spanish so the original evidence and caveats remain traceable.
 
 | Directory | Contents |
 |---|---|
+| `skills/obsidian-registro/` | Standalone instructions and a Markdown template for a manual journal |
 | `src/original/` | Portable A family, kept separate from B |
 | `src/phase_b/` | Transport, synthetic integration, journal and simulated receipts |
 | `src/engine/` | Contracts, metrics, supervisor, reporting and offline simulation |

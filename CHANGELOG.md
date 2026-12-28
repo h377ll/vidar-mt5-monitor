@@ -1,5 +1,12 @@
 # Cambios
 
+## Documentación · Registro en Obsidian · 2026-12-28
+
+- Se añade una ficha en Markdown con instrucciones para documentar una operación
+  sin duplicar eventos ni confundir una solicitud con un cambio confirmado.
+- Un ejemplo ficticio muestra cómo registrar un cambio de stop en Obsidian.
+  El monitor público y su versión se mantienen.
+
 ## v0.1.0-dev · 2026-11-22
 
 - Primera publicación pública seleccionada, con historial Git independiente.

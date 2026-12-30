@@ -1,5 +1,11 @@
 # Seguridad de la versión experimental
 
+VidarRiskManager 1.02 solo admite cuentas demo. Al activar la gestión y
+confirmar en el gráfico puede enviar una modificación de SL/TP a MT5.
+Usa un perfil de pruebas aislado. Protege los archivos locales, las variables
+globales, los presets y los registros. El acceso de escritura al perfil debe
+limitarse a software de confianza. Consulta la [guía](docs/vidar-risk-manager.md).
+
 Solo código revisado y fixtures sintéticos. Se excluyen claves, tokens, `.env`,
 configuraciones de cuenta, bases SQLite, sidecars, spool, logs operativos,
 históricos privados, binarios y metodología propietaria.

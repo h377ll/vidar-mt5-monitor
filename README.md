@@ -2,16 +2,27 @@
 
 **VIDARNET** · *Deterministic systems. Observable intelligence. Verifiable workflows.*
 
-Experimental MetaTrader 5 observability, deterministic reconciliation and auditable
-trading infrastructure. This is VidarNet's first public research application:
-source code, synthetic fixtures and reproducible checks—not a production trading
-product.
+Tools for observing MetaTrader 5, reconciling records and reviewing SL/TP changes.
 
-**Version: `v0.1.0-dev` · Experimental research and development.**
-There is no order executor in this distribution. Real-position management and
-autonomous execution are **not validated**. The offline management simulator
-always returns `execution_allowed=false` and `broker_result=NOT_SENT`.
-**Do not use this release to operate real accounts.**
+## VidarRiskManager 1.02 · Public demo
+
+[**Get the EA**](ea/VidarRiskManager.mq5) · [Setup and controls](docs/vidar-risk-manager.md) · [Local helper](tools/vrm_demo.py) · [Obsidian journal](skills/obsidian-registro/SKILL.md)
+
+![Illustration of the idle panel using invented data](docs/vidar-risk-manager.svg)
+
+The standalone EA records a local journal. **Demo accounts only. Management
+is off by default.** With management enabled, you can review a proposal on
+the chart and authorize a one-time SL/TP change on an existing target. For
+break-even, the EA can resolve a unique position by symbol and keep its TP.
+The pixel tree leaves the panel whenever a proposal needs your attention.
+
+## Monitor · `v0.1.0-dev` baseline
+
+The original monitor and its offline simulator remain separate from this EA.
+The simulator always returns `execution_allowed=false` and
+`broker_result=NOT_SENT`. The architecture and baseline checks below describe
+the monitor. [Run the separate manager tests](docs/vidar-risk-manager.md#offline-tests)
+from the default branch. **Do not use these experimental tools on live accounts.**
 
 [Architecture](#system-architecture) · [Capabilities](#implemented-capabilities) ·
 [Run the checks](#requirements-and-reproducible-tests) ·
@@ -158,6 +169,7 @@ Spanish so the original evidence and caveats remain traceable.
 
 | Reference | Purpose |
 |---|---|
+| [VidarRiskManager 1.02](docs/vidar-risk-manager.md) | Read-only startup, demo controls, break-even and local journal |
 | [Obsidian journal](docs/operator-review.md) | One illustrative workflow and a [Spanish Obsidian skill](skills/obsidian-registro/SKILL.md) with a blank note |
 | [Validation](docs/VALIDATION.md) | Baseline environment, check counts and what the tests do not establish |
 | [Provenance](docs/PROVENANCE.md) | Selected public sources, transformations, exclusions and rights |
@@ -178,7 +190,7 @@ Spanish so the original evidence and caveats remain traceable.
 | `src/engine/` | Contracts, metrics, supervisor, reporting and offline simulation |
 | `src/provider/` | Transport-free MCP normalizers and experimental RPyC client |
 | `src/service/` | CLI, snapshot validation, outbox, backup and offline inputs |
-| `ea/` | Demo observer 0.10 and C candidate 0.11 MQL5 sources |
+| `ea/` | Observer 0.10, C candidate 0.11 and the standalone demo RiskManager 1.02 |
 | `tests/` | Dedicated harnesses and invented fixtures |
 | `evidence/publication/` | Sanitized original publication results |
 | `docs/provenance/` | Original source selection and hashes |

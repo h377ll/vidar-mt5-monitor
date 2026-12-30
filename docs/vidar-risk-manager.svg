@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="288" viewBox="0 0 568 288" role="img" aria-labelledby="title description">
+  <title id="title">VidarRiskManager 1.02 · Demo</title>
+  <desc id="description">Illustration of the idle panel with a synthetic login, read-only status and pixel tree.</desc>
+  <rect x="0.5" y="0.5" width="567" height="287" fill="#111e2c" stroke="#708090"/>
+  <g font-family="Arial, Liberation Sans, sans-serif" font-size="13" fill="#fff">
+    <text x="13" y="24" font-size="15" xml:space="preserve">VIDAR 1.02   /   DEMO   #123     0 armadas de 0</text>
+    <text x="13" y="48" fill="#7fffd4" xml:space="preserve">Solo lectura   /   Gestion demo desactivada</text>
+    <text x="13" y="93" font-size="16">Sin propuestas pendientes.</text>
+    <text x="13" y="127" fill="#c0c0c0">No se abren ni cierran operaciones.</text>
+    <text x="13" y="190" font-size="12" fill="#b0c4de">Esperando propuestas de Vidar.</text>
+    <text x="13" y="271" font-size="12" fill="#7fffd4" xml:space="preserve">Diario  /  esperando historial MT5</text>
+  </g>
+  <g transform="translate(448 58) scale(5)" shape-rendering="crispEdges">
+    <path d="M8 0h1v1H8zM7 1h3v1H7zM8 2h1v1H8z" fill="#ffd371"/>
+    <path d="M8 3h1v1H8zM7 4h2v1H7zM6 5h2v1H6zM5 6h2v1H5zM7 7h1v1H7zM6 8h2v1H6zM5 9h2v1H5zM4 10h2v1H4zM3 11h2v1H3zM6 12h1v1H6zM5 13h2v1H5zM4 14h2v1H4zM3 15h2v1H3zM2 16h2v1H2zM1 17h1v1H1z" fill="#71efbc"/>
+    <path d="M9 4h1v1H9zM8 5h2v1H8zM7 6h2v1H7zM8 7h1v1H8zM8 8h2v1H8zM7 9h3v1H7zM6 10h3v1H6zM5 11h3v1H5zM7 12h2v1H7zM7 13h3v1H7zM6 14h3v1H6zM5 15h4v1H5zM4 16h3v1H4zM2 17h3v1H2z" fill="#20c089"/>
+    <path d="M10 5h1v1H10zM9 6h3v1H9zM9 7h1v1H9zM10 8h1v1H10zM10 9h2v1H10zM9 10h4v1H9zM8 11h6v1H8zM9 12h2v1H9zM10 13h2v1H10zM9 14h4v1H9zM9 15h5v1H9zM7 16h8v1H7zM5 17h11v1H5z" fill="#0d7b64"/>
+    <path d="M7 18h2v1H7zM7 19h2v1H7z" fill="#d59b5e"/>
+    <path d="M9 18h1v1H9zM9 19h1v1H9zM5 20h7v1H5z" fill="#845a42"/>
+  </g>
+</svg>

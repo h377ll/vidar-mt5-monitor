@@ -5,6 +5,12 @@ capabilities, reproducible checks and current limitations. The detailed records
 below are retained in their original Spanish to preserve their evidence and
 provenance.
 
+## VidarRiskManager 1.02
+
+The [demo EA guide](vidar-risk-manager.md) covers the journal, pixel tree,
+local helper, opt-in SL/TP management and separate test harnesses.
+The [source](../ea/VidarRiskManager.mq5) is available on the default branch.
+
 ## Suggested reading paths
 
 | Goal | Read |
@@ -30,4 +36,4 @@ the original publication described in each record.
 
 The project is experimental. Synthetic tests are not evidence of production
 readiness, real-position management, profitability or validated autonomous
-execution. There is no order executor in this distribution.
+execution. Only the separate demo EA can submit approved SL/TP modifications.

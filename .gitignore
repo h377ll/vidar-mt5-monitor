@@ -95,6 +95,8 @@ node_modules/
 build/
 dist/
 *.ex5
+*.set
+VRM_Demo102_*
 *.exe
 *.dll
 *.so
